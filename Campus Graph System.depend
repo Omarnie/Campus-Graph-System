@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1778446659 source:c:\users\alyamen.ps\desktop\data2\campus graph system\main.cpp
+	<iostream>
+	<vector>
+	<queue>
+
